@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "LGMR6CGY6KE1B8",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/order/CNWTESTDELIVERY",
+      "status": 404,
+      "durationMs": 11,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; tr-TR) WindowsPowerShell/5.1.22621.6133"
+    },
+    "created_at": "2026-07-04T12:34:36.428Z"
+  },
+  {
+    "id": "LGMR6CK1454B06",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 30,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:00.197Z"
+  },
+  {
+    "id": "LGMR6CK15582D1",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:00.233Z"
+  },
+  {
+    "id": "LGMR6CK157E0B7",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:00.235Z"
+  },
+  {
+    "id": "LGMR6CK15P7432",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:00.253Z"
+  },
+  {
+    "id": "LGMR6CK1KLC489",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404,
+      "durationMs": 4,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:00.789Z"
+  },
+  {
+    "id": "LGMR6CK5MW2A2C",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment.html",
+      "status": 200,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:06.056Z"
+  },
+  {
+    "id": "LGMR6CK5NE8DED",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:06.074Z"
+  },
+  {
+    "id": "LGMR6CK5NG1243",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 200,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:06.076Z"
+  },
+  {
+    "id": "LGMR6CKDK47AA8",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/paytr/create-payment",
+      "status": 500,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:16.324Z"
+  },
+  {
+    "id": "LGMR6CKH7H6B1A",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/destek.html",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:21.053Z"
+  },
+  {
+    "id": "LGMR6CKH7VD8D4",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:21.067Z"
+  },
+  {
+    "id": "LGMR6CKH7W9C45",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:21.068Z"
+  },
+  {
+    "id": "LGMR6CKH7Y4C0E",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:21.070Z"
+  },
+  {
+    "id": "LGMR6CKH8V53F6",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/support-tickets/my",
+      "status": 304,
+      "durationMs": 12,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:21.103Z"
+  },
+  {
+    "id": "LGMR6CKL9T19D9",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/support-tickets/TKMR29CRS3",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:26.321Z"
+  },
+  {
+    "id": "LGMR6CKPOK59C0",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/support-tickets/TKMR29F4R1",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:32.036Z"
+  },
+  {
+    "id": "LGMR6CKRYK9BB1",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/cezalar.html",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:34.988Z"
+  },
+  {
+    "id": "LGMR6CKRYV4879",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:34.999Z"
+  },
+  {
+    "id": "LGMR6CKRYX3E3E",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:35.001Z"
+  },
+  {
+    "id": "LGMR6CKRYZF848",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:35.003Z"
+  },
+  {
+    "id": "LGMR6CKRZP404C",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/punishments?type=ban",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:35.029Z"
+  },
+  {
+    "id": "LGMR6CKVDKE45E",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/destek.html",
+      "status": 304,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:39.416Z"
+  },
+  {
+    "id": "LGMR6CKVDX679E",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:39.429Z"
+  },
+  {
+    "id": "LGMR6CKVDZ934E",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:39.431Z"
+  },
+  {
+    "id": "LGMR6CKVE1A19D",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:39.433Z"
+  },
+  {
+    "id": "LGMR6CKVECF094",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/support-tickets/my",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:39.444Z"
+  },
+  {
+    "id": "LGMR6CKWO71D4E",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/basvuru.html",
+      "status": 304,
+      "durationMs": 10,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:41.095Z"
+  },
+  {
+    "id": "LGMR6CKWONB44A",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:41.111Z"
+  },
+  {
+    "id": "LGMR6CKWOQE313",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:41.114Z"
+  },
+  {
+    "id": "LGMR6CKWOS27EA",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:41.116Z"
+  },
+  {
+    "id": "LGMR6CKWPMF8C8",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/applications/my",
+      "status": 304,
+      "durationMs": 7,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:41.146Z"
+  },
+  {
+    "id": "LGMR6CL2VF4813",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/destek.html",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:49.132Z"
+  },
+  {
+    "id": "LGMR6CL2VT3872",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:49.145Z"
+  },
+  {
+    "id": "LGMR6CL2VVEA43",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:49.147Z"
+  },
+  {
+    "id": "LGMR6CL2VXACF0",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:49.149Z"
+  },
+  {
+    "id": "LGMR6CL2WED607",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/support-tickets/my",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:49.166Z"
+  },
+  {
+    "id": "LGMR6CL3N3D176",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/basvuru.html",
+      "status": 304,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:50.127Z"
+  },
+  {
+    "id": "LGMR6CL3NI4F59",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:50.142Z"
+  },
+  {
+    "id": "LGMR6CL3NJFFB4",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:50.144Z"
+  },
+  {
+    "id": "LGMR6CL3NL8E70",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 4,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:50.145Z"
+  },
+  {
+    "id": "LGMR6CL3O38374",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/applications/my",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:50.163Z"
+  },
+  {
+    "id": "LGMR6CL4SLFF18",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment.html",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:51.621Z"
+  },
+  {
+    "id": "LGMR6CL4T1F180",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:51.637Z"
+  },
+  {
+    "id": "LGMR6CL4T3FD69",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:37:51.639Z"
+  },
+  {
+    "id": "LGMR6CLEUJ28DF",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:04.651Z"
+  },
+  {
+    "id": "LGMR6CLEUZ0EB5",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:04.668Z"
+  },
+  {
+    "id": "LGMR6CLEV26A40",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:04.670Z"
+  },
+  {
+    "id": "LGMR6CLEV41864",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:04.672Z"
+  },
+  {
+    "id": "LGMR6CLT3V67C8",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/profile.html",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:23.131Z"
+  },
+  {
+    "id": "LGMR6CLT4B6349",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:23.147Z"
+  },
+  {
+    "id": "LGMR6CLT4DB5BC",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:23.149Z"
+  },
+  {
+    "id": "LGMR6CLT4M5C94",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:23.158Z"
+  },
+  {
+    "id": "LGMR6CLT53EA9D",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/profile",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:23.175Z"
+  },
+  {
+    "id": "LGMR6CLX7G69B5",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/destek.html",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:28.444Z"
+  },
+  {
+    "id": "LGMR6CLX7SBBAF",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:28.456Z"
+  },
+  {
+    "id": "LGMR6CLX7U1920",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:28.458Z"
+  },
+  {
+    "id": "LGMR6CLX7Y1E2A",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:28.462Z"
+  },
+  {
+    "id": "LGMR6CLX8C85BD",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/support-tickets/my",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:28.477Z"
+  },
+  {
+    "id": "LGMR6CM16B89AC",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/profile.html",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:33.587Z"
+  },
+  {
+    "id": "LGMR6CM16OB82C",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:33.601Z"
+  },
+  {
+    "id": "LGMR6CM16Q4241",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:33.602Z"
+  },
+  {
+    "id": "LGMR6CM16R4902",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:33.603Z"
+  },
+  {
+    "id": "LGMR6CM1769D20",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/profile",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:38:33.618Z"
+  },
+  {
+    "id": "LGMR6D2DTRD2CD",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 31,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:16.479Z"
+  },
+  {
+    "id": "LGMR6D2DUACD31",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:16.498Z"
+  },
+  {
+    "id": "LGMR6D2DUN4982",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:16.511Z"
+  },
+  {
+    "id": "LGMR6D2DUTFABD",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:16.517Z"
+  },
+  {
+    "id": "LGMR6D2DY0EDA3",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:16.632Z"
+  },
+  {
+    "id": "LGMR6D2FPYBE54",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment.html",
+      "status": 200,
+      "durationMs": 5,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:18.934Z"
+  },
+  {
+    "id": "LGMR6D2FQS1028",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:18.965Z"
+  },
+  {
+    "id": "LGMR6D2FQV1E66",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 200,
+      "durationMs": 6,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:18.967Z"
+  },
+  {
+    "id": "LGMR6D2SVAA52D",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/paytr/create-payment",
+      "status": 500,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:51:35.974Z"
+  },
+  {
+    "id": "LGMR6D3S8Z03E1",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/paytr/create-payment",
+      "status": 500,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:52:21.827Z"
+  },
+  {
+    "id": "LGMR6DCQ9YE630",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 24,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:19.174Z"
+  },
+  {
+    "id": "LGMR6DCQAFC389",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:19.191Z"
+  },
+  {
+    "id": "LGMR6DCQAT7F15",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 200,
+      "durationMs": 4,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:19.205Z"
+  },
+  {
+    "id": "LGMR6DCQAY4438",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:19.211Z"
+  },
+  {
+    "id": "LGMR6DCQDN4FDE",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:19.307Z"
+  },
+  {
+    "id": "LGMR6DCXG8B62F",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment.html?cart=1",
+      "status": 200,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:28.472Z"
+  },
+  {
+    "id": "LGMR6DCXH3BCC7",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:28.503Z"
+  },
+  {
+    "id": "LGMR6DCXH6C23B",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 200,
+      "durationMs": 5,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:28.506Z"
+  },
+  {
+    "id": "LGMR6DD1PW577E",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/paytr/create-payment",
+      "status": 400,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:34.004Z"
+  },
+  {
+    "id": "LGMR6DD6SK632D",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/paytr/create-payment",
+      "status": 500,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-04T12:59:40.580Z"
+  },
+  {
+    "id": "LGMR9G0U541336",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 78,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:21.688Z"
+  },
+  {
+    "id": "LGMR9G0U8E3639",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 200,
+      "durationMs": 5,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:21.806Z"
+  },
+  {
+    "id": "LGMR9G0U8I8B52",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 200,
+      "durationMs": 13,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:21.810Z"
+  },
+  {
+    "id": "LGMR9G0UA6A2BB",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 200,
+      "durationMs": 28,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:21.870Z"
+  },
+  {
+    "id": "LGMR9G0UG71B90",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:22.087Z"
+  },
+  {
+    "id": "LGMR9G0WR7878E",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:25.075Z"
+  },
+  {
+    "id": "LGMR9G0WRXF52F",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:25.101Z"
+  },
+  {
+    "id": "LGMR9G0WRZ9514",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:25.103Z"
+  },
+  {
+    "id": "LGMR9G0WS80F2C",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:25.112Z"
+  },
+  {
+    "id": "LGMR9G0WZVCAED",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:25.387Z"
+  },
+  {
+    "id": "LGMR9G0YW06FF4",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment.html",
+      "status": 200,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:27.840Z"
+  },
+  {
+    "id": "LGMR9G0YWMED16",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:27.862Z"
+  },
+  {
+    "id": "LGMR9G0YWO5186",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:27.864Z"
+  },
+  {
+    "id": "LGMR9G19BW321A",
+    "type": "delivery_retry_scheduled",
+    "details": {
+      "merchant_oid": "CNW1783355861367AF7A829D",
+      "command": "lp user racing_time parent add vip",
+      "attempts": 1
+    },
+    "created_at": "2026-07-06T16:37:41.373Z"
+  },
+  {
+    "id": "LGMR9G19C189D7",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/paytr/create-payment",
+      "status": 200,
+      "durationMs": 10,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:41.377Z"
+  },
+  {
+    "id": "LGMR9G19D0683F",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment-success.html?oid=CNW1783355861367AF7A829D",
+      "status": 200,
+      "durationMs": 15,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:41.413Z"
+  },
+  {
+    "id": "LGMR9G19DJCFC4",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 304,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:41.431Z"
+  },
+  {
+    "id": "LGMR9G19DU97A8",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/order/CNW1783355861367AF7A829D",
+      "status": 200,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:41.442Z"
+  },
+  {
+    "id": "LGMR9G1INF5236",
+    "type": "delivery_retry_scheduled",
+    "details": {
+      "merchant_oid": "CNW1783355861367AF7A829D",
+      "command": "lp user racing_time parent add vip",
+      "attempts": 1
+    },
+    "created_at": "2026-07-06T16:37:53.451Z"
+  },
+  {
+    "id": "LGMR9G1INH0087",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/order/CNW1783355861367AF7A829D/confirm-minecraft",
+      "status": 200,
+      "durationMs": 5,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:53.453Z"
+  },
+  {
+    "id": "LGMR9G1KYK9ADD",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/order/CNW1783355861367AF7A829D",
+      "status": 200,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:37:56.444Z"
+  },
+  {
+    "id": "LGMR9G1WJJ26A9",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/order/CNW1783355861367AF7A829D",
+      "status": 304,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:38:11.455Z"
+  },
+  {
+    "id": "LGMR9G283X49F7",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/order/CNW1783355861367AF7A829D",
+      "status": 304,
+      "durationMs": 0,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-06T16:38:26.445Z"
+  },
+  {
+    "id": "LGMRANKX4DDB28",
+    "type": "delivery_waiting_command",
+    "details": {
+      "merchant_oid": "CNW1783355861367AF7A829D"
+    },
+    "created_at": "2026-07-07T12:56:42.157Z"
+  },
+  {
+    "id": "LGMRANU6LGAE48",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 45,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:54.340Z"
+  },
+  {
+    "id": "LGMRANU6OI60BF",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:54.450Z"
+  },
+  {
+    "id": "LGMRANU6OR95CA",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:54.459Z"
+  },
+  {
+    "id": "LGMRANU6P5E1DA",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:54.473Z"
+  },
+  {
+    "id": "LGMRANU6TG781D",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404,
+      "durationMs": 4,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:54.628Z"
+  },
+  {
+    "id": "LGMRANUADZ2791",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:59.255Z"
+  },
+  {
+    "id": "LGMRANUAEW67FB",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/style.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:59.288Z"
+  },
+  {
+    "id": "LGMRANUAF0AFE8",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:59.292Z"
+  },
+  {
+    "id": "LGMRANUAFKFF6A",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/main.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:59.313Z"
+  },
+  {
+    "id": "LGMRANUAP33444",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:03:59.656Z"
+  },
+  {
+    "id": "LGMRANUEM6A508",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment.html",
+      "status": 200,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:04.734Z"
+  },
+  {
+    "id": "LGMRANUEMR6644",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 304,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:04.755Z"
+  },
+  {
+    "id": "LGMRANUEMUEE7A",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/js/auth.js",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:04.758Z"
+  },
+  {
+    "id": "LGMRANUMU37CF3",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/paytr/create-payment",
+      "status": 200,
+      "durationMs": 4,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:15.388Z"
+  },
+  {
+    "id": "LGMRANUMUQ0732",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/payment-success.html?oid=CNW17834294553849B4B830C",
+      "status": 200,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:15.410Z"
+  },
+  {
+    "id": "LGMRANUMV9630F",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/styles.css",
+      "status": 304,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:15.429Z"
+  },
+  {
+    "id": "LGMRANUMVKC983",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/order/CNW17834294553849B4B830C",
+      "status": 200,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:15.440Z"
+  },
+  {
+    "id": "LGMRANURBXCFCC",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/order/CNW17834294553849B4B830C/confirm-minecraft",
+      "status": 400,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:21.213Z"
+  },
+  {
+    "id": "LGMRANUW4R1A7D",
+    "type": "delivery_waiting_command",
+    "details": {
+      "merchant_oid": "CNW17834294553849B4B830C"
+    },
+    "created_at": "2026-07-07T13:04:27.435Z"
+  },
+  {
+    "id": "LGMRANUW4S6399",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/order/CNW17834294553849B4B830C/confirm-minecraft",
+      "status": 200,
+      "durationMs": 3,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:27.436Z"
+  },
+  {
+    "id": "LGMRANUXPO2E16",
+    "type": "request",
+    "details": {
+      "method": "POST",
+      "path": "/api/order/CNW17834294553849B4B830C/confirm-minecraft",
+      "status": 200,
+      "durationMs": 2,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:29.484Z"
+  },
+  {
+    "id": "LGMRANUYG9BFE9",
+    "type": "request",
+    "details": {
+      "method": "GET",
+      "path": "/api/order/CNW17834294553849B4B830C",
+      "status": 200,
+      "durationMs": 1,
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+    },
+    "created_at": "2026-07-07T13:04:30.441Z"
+  }
+]

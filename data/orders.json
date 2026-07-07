@@ -1,0 +1,66 @@
+[
+  {
+    "merchant_oid": "CNW1783355861367AF7A829D",
+    "status": "success",
+    "minecraft_username": "racing_time",
+    "email": "racingtime154@gmail.com",
+    "product": {
+      "id": "vip",
+      "name": "VIP",
+      "priceTl": 75,
+      "group": "vip"
+    },
+    "selected_product": {
+      "id": "vip",
+      "name": "VIP",
+      "requiredCredits": 75
+    },
+    "expected_amount": "7500",
+    "paytr_total_amount": "0",
+    "created_at": "2026-07-06T16:37:41.367Z",
+    "updated_at": "2026-07-07T12:56:42.142Z",
+    "delivery": {
+      "status": "waiting_command",
+      "command": "",
+      "attempts": 0,
+      "next_attempt_at": null,
+      "last_attempt_at": null,
+      "completed_at": null,
+      "last_error": "Oyun iÃ§i teslimat komutu henÃ¼z server.js iÃ§indeki deliveryCommand fonksiyonuna yazÄ±lmadÄ±.",
+      "response": "MINECRAFT_COMMAND_API_URL veya RCON_ENABLED=true ayarlÄ± deÄŸil.",
+      "transport": "none"
+    }
+  },
+  {
+    "merchant_oid": "CNW17834294553849B4B830C",
+    "status": "success",
+    "minecraft_username": "racingtime",
+    "email": "racingtime154@gmail.com",
+    "product": {
+      "id": "credits",
+      "name": "75 Kredi",
+      "priceTl": 75,
+      "group": null
+    },
+    "credits": 75,
+    "selected_product": {
+      "id": "vip",
+      "name": "VIP",
+      "requiredCredits": 75
+    },
+    "expected_amount": "7500",
+    "paytr_total_amount": "0",
+    "created_at": "2026-07-07T13:04:15.384Z",
+    "updated_at": "2026-07-07T13:04:29.483Z",
+    "delivery": {
+      "status": "queued",
+      "command": "",
+      "attempts": 0,
+      "next_attempt_at": "2026-07-07T13:04:29.483Z",
+      "last_attempt_at": null,
+      "completed_at": null,
+      "last_error": null,
+      "response": null
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "cyanidenw-paytr-ready",
+  "version": "1.0.0",
+  "description": "CyanideNW PayTR VIP market integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "mysql2": "^3.22.6"
+  }
+}
